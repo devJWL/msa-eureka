@@ -1,0 +1,8 @@
+group = 'junwoo.eureka'
+version = '0.0.1-SNAPSHOT'
+description = 'eureka'
+
+
+dependencies {
+    implementation 'org.springframework.cloud:spring-cloud-starter-netflix-eureka-server'
+}
