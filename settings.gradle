@@ -2,5 +2,6 @@ rootProject.name = 'msa'
 
 include (
         'eureka',
-        'product-service'
+        'product-service',
+        'order-service'
 )
