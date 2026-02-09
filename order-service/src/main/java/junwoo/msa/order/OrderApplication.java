@@ -1,4 +1,4 @@
-package eureka.order;
+package junwoo.msa.order;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

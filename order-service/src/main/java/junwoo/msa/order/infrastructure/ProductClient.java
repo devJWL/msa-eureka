@@ -1,4 +1,4 @@
-package eureka.order.infrastructure;
+package junwoo.msa.order.infrastructure;
 
 import org.springframework.cloud.openfeign.FeignClient;
 import org.springframework.web.bind.annotation.GetMapping;

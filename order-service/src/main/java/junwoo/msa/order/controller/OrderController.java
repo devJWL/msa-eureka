@@ -1,6 +1,6 @@
-package eureka.order.controller;
+package junwoo.msa.order.controller;
 
-import eureka.order.service.OrderService;
+import junwoo.msa.order.service.OrderService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;

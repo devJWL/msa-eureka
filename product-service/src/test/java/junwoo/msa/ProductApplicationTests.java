@@ -1,10 +1,10 @@
-package junwoo.eureka.server;
+package junwoo.msa;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class EurekaServerApplicationTests {
+class ProductApplicationTests {
 
     @Test
     void contextLoads() {

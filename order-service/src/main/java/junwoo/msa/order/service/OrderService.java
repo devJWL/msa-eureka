@@ -1,6 +1,6 @@
-package eureka.order.service;
+package junwoo.msa.order.service;
 
-import eureka.order.infrastructure.ProductClient;
+import junwoo.msa.order.infrastructure.ProductClient;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

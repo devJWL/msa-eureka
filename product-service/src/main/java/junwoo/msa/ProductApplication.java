@@ -1,4 +1,4 @@
-package eureka.product;
+package junwoo.msa;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
